@@ -1,16 +1,80 @@
-# React + Vite
+# FINANCE TRACKER
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern personal finance tracker built with React and Vite
 
-Currently, two official plugins are available:
+FINANCE TRACKER is a responsive web application designed to help users manage personal finances, track income and expenses, monitor budgets, and organize savings goals
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- **Dashboard** — overview of balance, income, expenses, and monthly budget
+- **Transactions** — add, edit, delete, search, and filter transactions
+- **Categories** — organize expenses by category
+- **Analytics** — spending statistics, category breakdowns, and monthly charts
+- **Budgets** — set category spending limits and track progress
+- **Savings Goals** — create financial goals and monitor savings progress
+- **CSV Export** — export transaction history
+- **Local Storage** — automatically save data in the browser
+- **Responsive Design** — adapts to different screen sizes
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the ESLint configuration
+- React
+- JavaScript
+- Vite
+- HTML
+- CSS
+- Local Storage
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Getting Started
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/hedetta/FINANCE-TRACKER.git
+```
+
+### 2. Navigate to the project directory
+
+```bash
+cd FINANCE-TRACKER
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
+
+```bash
+npm run dev
+```
+
+## Production Build
+
+To create an optimized production build, run:
+
+```bash
+npm run build
+```
+
+## Data Storage
+
+The application uses browser Local Storage to save transactions, budgets, and savings goals
+
+Data is stored locally in the browser and is not synchronized between different devices or browsers
+
+## Project Status
+
+Portfolio project — completed initial feature implementation
+
+## Author
+
+**hedetta**
+
+GitHub: [@hedetta](https://github.com/hedetta)
+
+## License
+
+This project is open source and available for personal and educational use
